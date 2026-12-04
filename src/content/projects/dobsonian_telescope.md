@@ -5,13 +5,16 @@ category: "hardware"
 featured: true
 date: 2026-10-15
 heroImage: "/assets/projects/dobsonian-telescope/hero.png"
-tools: ["OnShape", "Inkscape", "Impresión 3D", "Corte Láser", "Mecanizado CNC"]
+gallery: 
+  - src: "assets/projects/dobsonian-telescope/Parts_1.jpg"
+    caption: "Partes subensamles."
+tools: ["Onshape", "Inkscape", "Impresión 3D", "Corte Láser", "Mecanizado CNC"]
 specs:
   "Configuración Óptica": "Reflector Newtoniano sobre montura Dobsonian"
   "Estructura del Tubo": "Ensamblaje retráctil de 3 barras de aluminio"
   "Celda Primaria": "Soporte paramétrico impreso en 3D (PETG/PLA)"
   "Sistema de Apuntado": "Círculo graduado de 360° (39 cm de diámetro) diseñado en Inkscape"
-githubUrl: "https://github.com/andmdam"
+githubUrl: "https://github.com/AndmDam/newtonian_telescope"
 ---
 
 ## 1. Diseño Optomecánico y Estructura Retráctil

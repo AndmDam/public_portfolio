@@ -10,7 +10,7 @@ gallery:
     caption: "Acercamiento ejes de movimiento en coordenadas cartesianas X-Y-Z."
   - src: "assets/projects/impresora-concreto/extrusor_analysis.png"
     caption: "Análisis del movimiento de la mezcla en el tornillo helicoidal para la mezcla del mortero."
-tools: ["SolidWorks", "OnShape", "Mecanizado CNC", "LaTeX"]
+tools: ["SolidWorks", "Mecanizado CNC", "LaTeX"]
 specs:
   "Alcance": "Ingeniería conceptual y diseño electromecánico"
   "Controlador": "Duet 3 Mainboard 6XD + Duet 3 Expansion 1XD"
@@ -18,7 +18,7 @@ specs:
   "Transmisión": "Correas dentadas HTD (5M y 8M), husillos de bolas (16-05) y guías lineales HIWIN (HGR25/35)"
   "Estructura": "Perfiles de aluminio estructural (45 × 45, 45 × 90, 45 × 135, 45 × 180)"
   "Extrusión": "Tolva de carga con tornillo helicoidal (adición, mezcla y presión) y boquilla"
-githubUrl: "https://github.com/andmdam"
+githubUrl: "https://github.com/AndmDam/concrete_printer"
 ---
 
 ## 1. Arquitectura Mecánica y Estructural

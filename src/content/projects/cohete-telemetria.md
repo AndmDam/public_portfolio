@@ -5,7 +5,7 @@ category: "embedded"
 featured: true
 date: 2026-06-10
 heroImage: "/assets/projects/cohete/hero.png"
-tools: ["ESP32", "KiCad", "OnShape", "Impresión 3D", "Python", "C++"]
+tools: ["ESP32", "KiCad", "Onshape", "Impresión 3D", "Python", "C++"]
 specs:
   "Microcontrolador": "ESP32 / ESP32-CAM"
   "Sensores": "MPU6050, BMP180, QMC5883P, NEO-6M"

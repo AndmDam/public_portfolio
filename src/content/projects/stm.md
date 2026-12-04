@@ -14,7 +14,7 @@ gallery:
     caption: "Caracterización experimental I-V y calibración mediante unión de ruptura."
   - src: "assets/projects/stm/fuente_simetrica.png"
     caption: "Fuente de poder Simétrica_dual."
-tools: ["KiCad", "OnShape", "Impresión 3D", "ESP32", "Python", "C++", "LaTeX"]
+tools: ["KiCad", "Onshape", "Impresión 3D", "ESP32", "Python", "C++", "LaTeX"]
 specs:
   "Resolución de corriente": "0.1 nA"
   "Control piezoeléctrico": "Amplificación HV ±15 VDC"

@@ -27,3 +27,25 @@ pnpm-debug.log*
 .idea/
 *.swp
 *.swo
+
+# Archivos auxiliares de LaTeX
+*.aux
+*.bbl
+*.blg
+*.brf
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+
+# Salida PDF de TexMaker (Descomentar al estar finalizada)
+#*.pdf
+
+# Archivos extras
+*.zip

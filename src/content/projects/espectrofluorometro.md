@@ -5,7 +5,7 @@ category: "scientific-instrumentation"
 featured: true
 date: 2026-07-01
 heroImage: "/assets/projects/spectrofluorometer/hero.png"
-tools: ["Impresión 3D", "OnShape", "LaTeX", "Mecanizado CNC"]
+tools: ["Impresión 3D", "Onshape", "LaTeX", "Mecanizado CNC"]
 specs:
   "Fuentes Ópticas": "Láseres 402 nm, 452 nm, 516 nm + LED UV 365 nm"
   "Controlador Láser": "Driver OEM RGB 12 VDC (Modo CW / TTL 0–20 kHz)"
@@ -13,7 +13,7 @@ specs:
   "Alimentación": "12 VDC 3 A (Consumo: 1.73 A mín. – 2.40 A máx.)"
   "Óptica": "Cascada dicróica a 45° + Filtro ZWB2 (Wood's Glass)"
   "Mecánica": "Obturador de precalentamiento UV + Portacubetas Push-Push"
-githubUrl: "https://github.com/andmdam"
+githubUrl: "https://github.com/AndmDam/spectrofluorometer"
 ---
 ## 1. Arquitectura Óptica, Láseres y Disposición de Espejos
 El sistema óptico integra cuatro fuentes de excitación dentro de un chasis compacto para incidir sobre una cubeta de muestras, ubicando el sensor de fluorescencia a 45° respecto al haz de excitación para evitar interferencia directa:

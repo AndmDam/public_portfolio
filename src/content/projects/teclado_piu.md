@@ -5,7 +5,7 @@ category: "embedded"
 featured: false
 date: 2025-06-01
 heroImage: "/assets/projects/hands-piu/hero.png"
-tools: ["Arduino", "C++", "PlatformIO", "Impresión 3D","OnShape"]
+tools: ["Arduino", "C++", "PlatformIO", "Impresión 3D","Onshape"]
 specs:
   "Microcontrolador": "Arduino Leonardo (ATmega32U4 - USB HID)"
   "Firmware": "C++ en PlatformIO (Librería Keyboard.h)"
